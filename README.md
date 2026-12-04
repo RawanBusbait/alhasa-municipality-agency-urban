@@ -1,2 +1,2 @@
 # alhasa-municipality-agency-urban
-interactive 3D Al Hasa Munivipality explorer
+interactive 3D Al Hasa Municipality explorer
