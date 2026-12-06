@@ -1,0 +1,8 @@
+{
+  "name": "Construction Agency — Al-Ahsa Municipality",
+  "description": "Interactive 3D urban GIS environment from Earth orbit to Al-Ahsa Municipality and the Construction Agency offices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
